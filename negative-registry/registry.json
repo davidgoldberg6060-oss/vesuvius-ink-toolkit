@@ -1,0 +1,2620 @@
+{
+  "registry": "Vesuvius Negative Results Registry",
+  "version": "1.0.0",
+  "created": "2026-12-14",
+  "contributor": "Treyvon Pattillo",
+  "license": "MIT",
+  "acceptance_bar": "A region counts as a hit ONLY if ALL hold: control gate pass on known ink (PHerc0139 w035) AND cross-family Dice192 >= 0.2 (same-family agreement never counts) AND phase-scan p < 0.05 AND letterforms in the best window. Every entry below fails at least one leg.",
+  "null_policy": "Missing/unmeasured scores are null with an explanatory caveat, never zero-filled or invented.",
+  "entries": [
+    {
+      "id": "PHerc1203-fiesta1203_p000-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p000",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.01256937642833823,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.01256937642833823
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0007519860766289317,
+          "reader-v4": 6.235863921529865e-05,
+          "ink9um-s43-s075000": 0.0006960231952818688,
+          "ink9um-s42-s075000": 0.0004912620380760785
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p001-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p001",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0003745418693872302,
+          "ink9um-s42-s075000": 0.00012591894035193004
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p002-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p002",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.00023774058084442088,
+          "ink9um-s42-s075000": 0.00030927314499229973
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p003-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p003",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p004-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p004",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 2.7763895829862847e-05,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p005-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p005",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.001306555173958489
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p006-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p006",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.00012501923372826588,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p007-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p007",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p008-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p008",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p009-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p009",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p010-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p010",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.014853358561967834,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p011-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p011",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.00013392259274139549,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p012-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p012",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p013-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p013",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p014-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p014",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.0,
+          "ink9um-s42-s075000": 0.0
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-fiesta1203_p015-20261209",
+      "scroll": "PHerc1203",
+      "region": "fiesta1203_p015",
+      "segment": "sheet 30031 (ScrollFiesta piece)",
+      "date": "2026-12-09",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "ScrollFiesta tifxyz piece rendered 28 slices at 9.362 um/px; 4-model ink battery forward+reverse; cross-family scorer (Reader vs ink9um only counts)",
+        "models": [
+          "reader-v3",
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "same_family_dice192_max": 0.3930131004366812,
+        "dice192_pairs": {
+          "reader-v3__reader-v4": 0.0,
+          "reader-v3__ink9um-s43-s075000": 0.0,
+          "reader-v3__ink9um-s42-s075000": 0.0,
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.3930131004366812
+        },
+        "geomean_frac_gt192": 0.0,
+        "frac_gt192_forward": {
+          "reader-v3": 0.0,
+          "reader-v4": 0.0,
+          "ink9um-s43-s075000": 0.044049863817305676,
+          "ink9um-s42-s075000": 0.11187932118164676
+        },
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Battery models gate-tested on w035 (reader-v3 Pearson 0.678 / Dice160 0.520 per RESULTS); fiesta render path itself never validated with known ink (synthetic-ink test 0/35), so this negative is weakened \u2014 see caveats."
+      },
+      "verdict": "negative_same_family_agreement_only",
+      "caveats": [
+        "Fiesta render path unvalidated with known ink; silence may reflect pipeline blindness, not absence of ink.",
+        "Same-family ink9um s43-s42 Dice192 0.3930 on a tiny 111x172 piece; every cross-family pair exactly 0.0; diffuse wash viewed, no letterforms; s42 fires equally in reverse."
+      ],
+      "evidence": [
+        "scrollfiesta/fiesta-1203-kernel/RESULTS-2026-12-09.md",
+        "scrollfiesta/fiesta-1203-kernel/cross_family_report_1203.json"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_321811_qbr-studio-20261213",
+      "scroll": "PHerc1203",
+      "region": "win_321811_qbr",
+      "segment": "best-gated pocket (4 cm2 window)",
+      "date": "2026-12-13",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Aranke Studio softloss EMA checkpoint (SHA-256 verified) forward+reverse, cross-scored against existing reader-v3 / ink9um-s42 / ink9um-s43 maps; blob Tests A/B/D",
+        "models": [
+          "studio-softloss-20261023-EMA",
+          "reader-v3",
+          "ink9um-s42",
+          "ink9um-s43"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.022011233989621192,
+        "dice192_pairs": {
+          "studio__reader-v3": 0.0,
+          "studio__ink9um-s42": 0.0004082569977801026,
+          "studio__ink9um-s43": 0.022011233989621192
+        },
+        "studio_frac_gt192_forward": 0.04146604938271605,
+        "studio_frac_gt192_reverse": 0.027970893347050753,
+        "fwd_rev_pearson": 0.7650271018551954,
+        "fwd_rev_dice192": 0.2593366567376105,
+        "geomean_frac_gt192": null,
+        "phase_scan_p": 0.505,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Studio w035 forward Pearson 0.602 / Dice192 0.306 vs published ink; reverse Pearson -0.010 / Dice192 0.000."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Forward/reverse Pearson 0.63-0.77 (control -0.010): direction-independent surface-texture response.",
+        "geomean_frac_gt192 not recorded for this cross-score (null, not zero)."
+      ],
+      "evidence": [
+        "studio-1203/RESULTS-2026-12-13.md",
+        "studio-1203/pockets_cross_scores.json",
+        "blob-decision/DECISION-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_56743_qbr-studio-20261213",
+      "scroll": "PHerc1203",
+      "region": "win_56743_qbr",
+      "segment": "best-gated pocket (4 cm2 window)",
+      "date": "2026-12-13",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Aranke Studio softloss EMA checkpoint (SHA-256 verified) forward+reverse, cross-scored against existing reader-v3 / ink9um-s42 / ink9um-s43 maps; blob Tests A/B/D",
+        "models": [
+          "studio-softloss-20261023-EMA",
+          "reader-v3",
+          "ink9um-s42",
+          "ink9um-s43"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0792319656079325,
+        "dice192_pairs": {
+          "studio__reader-v3": 0.0792319656079325,
+          "studio__ink9um-s42": 0.0016849801887177812,
+          "studio__ink9um-s43": 0.004171336679499049
+        },
+        "studio_frac_gt192_forward": 0.03611554361113444,
+        "studio_frac_gt192_reverse": 0.009670237550895987,
+        "fwd_rev_pearson": 0.6269249502355979,
+        "fwd_rev_dice192": 0.05086746435456066,
+        "geomean_frac_gt192": null,
+        "phase_scan_p": 0.26,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Studio w035 forward Pearson 0.602 / Dice192 0.306 vs published ink; reverse Pearson -0.010 / Dice192 0.000."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Forward/reverse Pearson 0.63-0.77 (control -0.010): direction-independent surface-texture response.",
+        "geomean_frac_gt192 not recorded for this cross-score (null, not zero)."
+      ],
+      "evidence": [
+        "studio-1203/RESULTS-2026-12-13.md",
+        "studio-1203/pockets_cross_scores.json",
+        "blob-decision/DECISION-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_30118636_qbr-studio-20261213",
+      "scroll": "PHerc1203",
+      "region": "win_30118636_qbr",
+      "segment": "best-gated pocket (4 cm2 window)",
+      "date": "2026-12-13",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Aranke Studio softloss EMA checkpoint (SHA-256 verified) forward+reverse, cross-scored against existing reader-v3 / ink9um-s42 / ink9um-s43 maps; blob Tests A/B/D",
+        "models": [
+          "studio-softloss-20261023-EMA",
+          "reader-v3",
+          "ink9um-s42",
+          "ink9um-s43"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.021184815950920245,
+        "dice192_pairs": {
+          "studio__reader-v3": 0.021184815950920245,
+          "studio__ink9um-s42": 0.00016223560665977165,
+          "studio__ink9um-s43": 0.0
+        },
+        "studio_frac_gt192_forward": 0.008571887860082304,
+        "studio_frac_gt192_reverse": 0.005503043552812071,
+        "fwd_rev_pearson": 0.6754720636426547,
+        "fwd_rev_dice192": 0.011512456599865993,
+        "geomean_frac_gt192": null,
+        "phase_scan_p": 0.985,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Studio w035 forward Pearson 0.602 / Dice192 0.306 vs published ink; reverse Pearson -0.010 / Dice192 0.000."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Forward/reverse Pearson 0.63-0.77 (control -0.010): direction-independent surface-texture response.",
+        "geomean_frac_gt192 not recorded for this cross-score (null, not zero)."
+      ],
+      "evidence": [
+        "studio-1203/RESULTS-2026-12-13.md",
+        "studio-1203/pockets_cross_scores.json",
+        "blob-decision/DECISION-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_30118636_qbl-studio-20261213",
+      "scroll": "PHerc1203",
+      "region": "win_30118636_qbl",
+      "segment": "best-gated pocket (4 cm2 window)",
+      "date": "2026-12-13",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Aranke Studio softloss EMA checkpoint (SHA-256 verified) forward+reverse, cross-scored against existing reader-v3 / ink9um-s42 / ink9um-s43 maps; blob Tests A/B/D",
+        "models": [
+          "studio-softloss-20261023-EMA",
+          "reader-v3",
+          "ink9um-s42",
+          "ink9um-s43"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.049618620743886135,
+        "dice192_pairs": {
+          "studio__reader-v3": 0.0,
+          "studio__ink9um-s42": 0.0005754685958566261,
+          "studio__ink9um-s43": 0.049618620743886135
+        },
+        "studio_frac_gt192_forward": 0.007566015089163237,
+        "studio_frac_gt192_reverse": 0.0027957818930041153,
+        "fwd_rev_pearson": 0.6355455751690666,
+        "fwd_rev_dice192": 0.024739367863643884,
+        "geomean_frac_gt192": null,
+        "phase_scan_p": 0.325,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Studio w035 forward Pearson 0.602 / Dice192 0.306 vs published ink; reverse Pearson -0.010 / Dice192 0.000."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Forward/reverse Pearson 0.63-0.77 (control -0.010): direction-independent surface-texture response.",
+        "geomean_frac_gt192 not recorded for this cross-score (null, not zero)."
+      ],
+      "evidence": [
+        "studio-1203/RESULTS-2026-12-13.md",
+        "studio-1203/pockets_cross_scores.json",
+        "blob-decision/DECISION-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_30118636_qtr-studio-20261213",
+      "scroll": "PHerc1203",
+      "region": "win_30118636_qtr",
+      "segment": "best-gated pocket (4 cm2 window)",
+      "date": "2026-12-13",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Aranke Studio softloss EMA checkpoint (SHA-256 verified) forward+reverse, cross-scored against existing reader-v3 / ink9um-s42 / ink9um-s43 maps; blob Tests A/B/D",
+        "models": [
+          "studio-softloss-20261023-EMA",
+          "reader-v3",
+          "ink9um-s42",
+          "ink9um-s43"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0825911152396044,
+        "dice192_pairs": {
+          "studio__reader-v3": 0.0825911152396044,
+          "studio__ink9um-s42": 0.004585008701914421,
+          "studio__ink9um-s43": 0.005969507754390573
+        },
+        "studio_frac_gt192_forward": 0.01357103197932122,
+        "studio_frac_gt192_reverse": 0.014555707971345831,
+        "fwd_rev_pearson": 0.6436401020172607,
+        "fwd_rev_dice192": 0.07853247534196393,
+        "geomean_frac_gt192": null,
+        "phase_scan_p": 0.545,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Studio w035 forward Pearson 0.602 / Dice192 0.306 vs published ink; reverse Pearson -0.010 / Dice192 0.000."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Forward/reverse Pearson 0.63-0.77 (control -0.010): direction-independent surface-texture response.",
+        "geomean_frac_gt192 not recorded for this cross-score (null, not zero)."
+      ],
+      "evidence": [
+        "studio-1203/RESULTS-2026-12-13.md",
+        "studio-1203/pockets_cross_scores.json",
+        "blob-decision/DECISION-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "PHerc1203-win_30830031_qtr-probe-20261202",
+      "scroll": "PHerc1203",
+      "region": "win_30830031_qtr",
+      "segment": "probe pocket, segment auto_grown_20251005230830031 quadrant q_tr",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Four-architecture cross-check: Studio, ink9um s42, Reader v4, Rectina m2, forward+reverse; Tests A (fwd/rev), B (cross-model Dice192), D (phase scan)",
+        "models": [
+          "studio-softloss",
+          "ink9um-s42",
+          "reader-v4",
+          "rectina-m2"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1583,
+        "dice192_pairs": {
+          "studio__reader-v4": 0.0004,
+          "studio__rectina-m2": 0.1583,
+          "reader-v4__rectina-m2": 0.0027,
+          "reader-v4__ink9um-s42": 0.0,
+          "rectina-m2__ink9um-s42": 0.0,
+          "studio__ink9um-s42": 0.0004
+        },
+        "geomean_frac_gt192": 0.0,
+        "phase_scan_p": 0.81,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; Rectina m2 Pearson 0.685 / Dice160 0.615 (strongest control model measured); both gates PASS."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Studio-Rectina Dice192 0.1583 is below the 0.2 bar and driven by 3 shared texture blobs (62.7% of Rectina >192 px inside Studio mask); Rectina agrees with no other model.",
+        "Do not re-probe this pocket on the 9.362 um volume."
+      ],
+      "evidence": [
+        "blob-decision/DECISION-2026-12-02.md",
+        "blob-decision/gpu-crosscheck/RESULTS.md"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_2155_3092_10319-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_2155_3092_10319",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.04776582339827469,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.00873608567000141,
+          "reader-v4__ink9um-s42-s075000": 0.04776582339827469,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.047842914750045595
+        },
+        "geomean_frac_gt192": 0.00024573501275510206,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_2358_2561_4423-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_2358_2561_4423",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.012613462218554757,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.012613462218554757,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.09973842829523484
+        },
+        "geomean_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_2549_3955_7370-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_2549_3955_7370",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.10640360574878817
+        },
+        "geomean_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_4001_5452_7369-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_4001_5452_7369",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.005960965291798866,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.005960965291798866,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.046176547174724414
+        },
+        "geomean_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_4683_5621_10320-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_4683_5621_10320",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.0,
+          "reader-v4__ink9um-s42-s075000": 0.0,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.1381880083223
+        },
+        "geomean_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0358-PHerc0358_5114_5317_4423-20261202",
+      "scroll": "PHerc0358",
+      "region": "PHerc0358_5114_5317_4423",
+      "segment": "VC3D survey mesh (first unwrap)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "First ink pass on 6 survey meshes: Reader v4 + ink9um s43/s42 forward+reverse, 3-model geo-mean, phase scan",
+        "models": [
+          "reader-v4",
+          "ink9um-s43-s075000",
+          "ink9um-s42-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0054680634406952255,
+        "dice192_pairs": {
+          "reader-v4__ink9um-s43-s075000": 0.004261328444367366,
+          "reader-v4__ink9um-s42-s075000": 0.0054680634406952255,
+          "ink9um-s43-s075000__ink9um-s42-s075000": 0.06948367007024404
+        },
+        "geomean_frac_gt192": 6.915656887755102e-05,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "Reader v4 Pearson 0.651 / Dice160 0.425; ink9um s43-s075000 Pearson 0.529 / Dice160 0.492 (K1 v4)."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Phase scan undefined: 0-1 geo-mean centroids (nothing to scan); phase_scan_p is null, not zero.",
+        "Survey-mesh geometry may contain sheet jumps; later ScrollFiesta resegmentation of these regions also negative (see PROGRESS.md), not separately registered here."
+      ],
+      "evidence": [
+        "fresh-scroll/pherc0358/RESULTS-2026-12-02.md",
+        "fresh-scroll/pherc0358/score-0358-v2-local.json"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251028213516-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251028213516",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0678,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0678,
+          "reader-v4__reader-v3": 0.2084,
+          "reader-v4__argus-v3": 0.0425
+        },
+        "geomean_frac_gt192": 0.00035,
+        "reader_v4_frac_gt192": 0.00094,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 6e-05,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.0
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251028220042-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251028220042",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1144,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0013,
+          "reader-v4__reader-v3": 0.3336,
+          "reader-v4__argus-v3": 0.1144
+        },
+        "geomean_frac_gt192": 0.00213,
+        "reader_v4_frac_gt192": 0.00523,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 0.00222,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.0959
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251028220955-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251028220955",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0304,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0025,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0304
+        },
+        "geomean_frac_gt192": 4e-05,
+        "reader_v4_frac_gt192": 0.00076,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 0.0009,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.0
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251028222030-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251028222030",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.2234,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0501,
+          "reader-v4__reader-v3": 0.2011,
+          "reader-v4__argus-v3": 0.1047
+        },
+        "geomean_frac_gt192": 0.00052,
+        "reader_v4_frac_gt192": 0.00181,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 0.00111,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.2234
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative_dice_leg_crossed_other_legs_failed",
+      "caveats": [
+        "GPU re-check ink9um s43-s075000 vs reader-v4 Dice192 0.2234 clears the Dice leg alone; geo3 frac>192 0.00021, fwd frac>192 0.00111 (31x below w035 control 0.0343), best window diffuse smudges, no phase scan run. Shared-texture overlap, already ~0.2 on published TIFFs.",
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251028225813-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251028225813",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1573,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.3864,
+          "reader-v4__argus-v3": 0.1573
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.00163,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 0.00031,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.0
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc0800-20251029010146-20261202",
+      "scroll": "PHerc0800",
+      "region": "20251029010146",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; plus GPU re-check ink9um s43-s075000 fwd+rev",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)",
+          "ink9um-s43-s075000"
+        ],
+        "directions": [
+          "forward",
+          "reverse"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0234,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0234
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.00025,
+        "phase_scan_p": null,
+        "letterforms_observed": false,
+        "gpu_recheck_ink9um_s43_frac_gt192_forward": 1e-05,
+        "gpu_recheck_dice192_s43_vs_reader_v4": 0.0
+      },
+      "control_gate": {
+        "passed": true,
+        "control": "PHerc0139 w035",
+        "note": "ink9um s43-s075000 gate PASS (Pearson 0.529 / Dice160 0.492); reader-v4 Pearson 0.651 / Dice160 0.425; geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502180708-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502180708",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502180748-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502180748",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502182142-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502182142",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502182456-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502182456",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502183138-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502183138",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502183421-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502183421",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0206,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0147,
+          "reader-v4__argus-v3": 0.0206
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 7e-05,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502184201-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502184201",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502184658-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502184658",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1449,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.1449
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0001,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502184845-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502184845",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502185519-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502185519",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 2e-05,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250502205333-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250502205333",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.0,
+          "reader-v4__argus-v3": 0.0
+        },
+        "geomean_frac_gt192": 0.0,
+        "reader_v4_frac_gt192": 0.0,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250702235910-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250702235910",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.2029,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0718,
+          "reader-v4__reader-v3": 0.4911,
+          "reader-v4__argus-v3": 0.2029
+        },
+        "geomean_frac_gt192": 0.00298,
+        "reader_v4_frac_gt192": 0.00559,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative_dice_leg_crossed_other_legs_failed",
+      "caveats": [
+        "Reader-v4 vs argus-v3 Dice192 0.2029 clears the Dice leg alone; reader-v4 vs ink9um (independent architecture) 0.0718, geo4 frac>192 0.00298 vs control 0.0345, best window diffuse blobs, no letterforms.",
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250703025628-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250703025628",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1391,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.3285,
+          "reader-v4__argus-v3": 0.1391
+        },
+        "geomean_frac_gt192": 0.00057,
+        "reader_v4_frac_gt192": 0.00161,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20250703034159-20261202",
+      "scroll": "PHerc1447",
+      "region": "20250703034159",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.0518,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.1944,
+          "reader-v4__argus-v3": 0.0518
+        },
+        "geomean_frac_gt192": 2e-05,
+        "reader_v4_frac_gt192": 0.0006,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20251105093211-20261202",
+      "scroll": "PHerc1447",
+      "region": "20251105093211",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.113,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0,
+          "reader-v4__reader-v3": 0.3705,
+          "reader-v4__argus-v3": 0.113
+        },
+        "geomean_frac_gt192": 5e-05,
+        "reader_v4_frac_gt192": 0.00026,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20260928183143-20261202",
+      "scroll": "PHerc1447",
+      "region": "20260928183143",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1867,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0486,
+          "reader-v4__reader-v3": 0.4938,
+          "reader-v4__argus-v3": 0.1867
+        },
+        "geomean_frac_gt192": 0.00244,
+        "reader_v4_frac_gt192": 0.00601,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20260928183144-20261202",
+      "scroll": "PHerc1447",
+      "region": "20260928183144",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1856,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.0377,
+          "reader-v4__reader-v3": 0.4198,
+          "reader-v4__argus-v3": 0.1856
+        },
+        "geomean_frac_gt192": 0.00076,
+        "reader_v4_frac_gt192": 0.00276,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    },
+    {
+      "id": "PHerc1447-20260928183145-20261202",
+      "scroll": "PHerc1447",
+      "region": "20260928183145",
+      "segment": "published segment (surface volume)",
+      "date": "2026-12-02",
+      "contributor": "Treyvon Pattillo",
+      "method": {
+        "description": "Published ink TIFFs re-scored (reader-v4 + 4-model geo-mean vs published ink9um/reader-v3/argus-v3); best-window inspection; GPU re-check staged but not run (Kaggle 429)",
+        "models": [
+          "reader-v4",
+          "ink9um (published)",
+          "reader-v3 (published, same family as reader-v4)",
+          "argus-v3 (published)"
+        ],
+        "directions": [
+          "forward"
+        ]
+      },
+      "scores": {
+        "cross_family_dice192_max": 0.1522,
+        "dice192_pairs": {
+          "reader-v4__ink9um": 0.1035,
+          "reader-v4__reader-v3": 0.4771,
+          "reader-v4__argus-v3": 0.1522
+        },
+        "geomean_frac_gt192": 0.00146,
+        "reader_v4_frac_gt192": 0.00274,
+        "phase_scan_p": null,
+        "letterforms_observed": false
+      },
+      "control_gate": {
+        "passed": null,
+        "control": "PHerc0139 w035",
+        "note": "Reader-v4 gate PASS (Pearson 0.651 / Dice160 0.425); published-model gates not individually recorded in source files (null). Geo-mean control frac>192 0.0345."
+      },
+      "verdict": "negative",
+      "caveats": [
+        "Reader-v4 vs reader-v3 Dice192 is same-family agreement and never counts toward the bar.",
+        "Phase scan not run on this segment (nothing to scan); phase_scan_p is null, not zero."
+      ],
+      "evidence": [
+        "all-scrolls/0800-1447-recheck-2026-12-02.md",
+        "all-scrolls/0800-1447-step1-verification.json",
+        "all-scrolls/rescan-2026-12-02.csv"
+      ]
+    }
+  ]
+}

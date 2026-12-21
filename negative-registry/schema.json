@@ -1,0 +1,251 @@
+{
+  "$defs": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "caveats": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "contributor": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "control_gate": {
+          "additionalProperties": false,
+          "properties": {
+            "control": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "note": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "passed": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "passed",
+            "control",
+            "note"
+          ],
+          "type": "object"
+        },
+        "date": {
+          "format": "date",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9._-]+$",
+          "type": "string"
+        },
+        "method": {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "directions": {
+              "items": {
+                "enum": [
+                  "forward",
+                  "reverse"
+                ]
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "models": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "description",
+            "models",
+            "directions"
+          ],
+          "type": "object"
+        },
+        "region": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "scores": {
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "properties": {
+            "cross_family_dice192_max": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "dice192_pairs": {
+              "additionalProperties": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "type": "object"
+            },
+            "geomean_frac_gt192": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "letterforms_observed": {
+              "type": "boolean"
+            },
+            "phase_scan_p": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "same_family_dice192_max": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "frac_gt192_forward": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          },
+          "required": [
+            "cross_family_dice192_max",
+            "dice192_pairs",
+            "geomean_frac_gt192",
+            "phase_scan_p",
+            "letterforms_observed"
+          ],
+          "type": "object"
+        },
+        "scroll": {
+          "pattern": "^PHerc[0-9A-Za-z. ]+$",
+          "type": "string"
+        },
+        "segment": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "negative",
+            "negative_dice_leg_crossed_other_legs_failed",
+            "negative_same_family_agreement_only",
+            "inconclusive"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "scroll",
+        "region",
+        "segment",
+        "date",
+        "contributor",
+        "method",
+        "scores",
+        "control_gate",
+        "verdict",
+        "caveats",
+        "evidence"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://example.invalid/vesuvius/negative-registry/schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One entry per ruled-out region/method. A hit requires ALL of: control-gate pass on known ink, cross-family Dice192 >= 0.2 (same-family agreement never counts), phase-scan p < 0.05, and letterforms. Missing scores are null with a caveat, never invented or zero-filled.",
+  "properties": {
+    "acceptance_bar": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "contributor": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "created": {
+      "format": "date",
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "$ref": "#/$defs/entry"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "license": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "null_policy": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "registry": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "registry",
+    "version",
+    "created",
+    "contributor",
+    "license",
+    "acceptance_bar",
+    "null_policy",
+    "entries"
+  ],
+  "title": "Vesuvius Negative Results Registry",
+  "type": "object"
+}

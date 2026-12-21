@@ -1,0 +1,5 @@
+positive_w035_control: verdict=PASS (expected PASS, OK) trust=98.8/100 cross_Dice192=0.5717 GT Pearson=0.678 Dice160=0.520
+negative_pherc1203_pocket: verdict=FAIL (expected FAIL, OK) trust=28.3/100 cross_Dice192=0.0826 no GT
+Evidence pack: /home/hatch/workspace/vesuvius-prize/december-progress-prize/claim-verifier/evidence/demo-evidence.json
+Evidence pack: /home/hatch/workspace/vesuvius-prize/december-progress-prize/claim-verifier/evidence/demo-evidence.md
+DEMO PASS

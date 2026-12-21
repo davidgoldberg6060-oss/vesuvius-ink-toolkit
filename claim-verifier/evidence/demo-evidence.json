@@ -1,0 +1,287 @@
+{
+  "demo_mode": "real",
+  "all_expected_verdicts_met": true,
+  "reports": [
+    {
+      "tool": "claim-verifier",
+      "version": "1.0.0",
+      "generated_utc": "2026-12-15T03:12:48.388484+00:00",
+      "labels": {
+        "case": "positive_w035_control",
+        "description": "w035 known ink: reader-v3 (Reader family) vs ink9um-s43 (ink9um family), Dec 8 R1 outputs",
+        "expected_verdict": "PASS",
+        "claim": "all-scrolls/control-tests/koine-r1/outputs/reader-v3_koine.tif",
+        "claim_sha256": "ea9b10dce27718c5f3ae0484212b51b45260bd78bcbb96ebdba368433fd9ee12",
+        "second": "all-scrolls/control-tests/koine-r1/outputs/ink9um-s43-s075000_koine.tif",
+        "second_sha256": "41b8ea884c06965c18afe17733e0bce8ad3ed2af9bed608a9b6fed8c23dd87e0",
+        "reverse": "all-scrolls/control-tests/koine-r1/outputs/reader-v3_koine_reverse.tif",
+        "reverse_sha256": "e305a3a1b492077034096e3b87d9eeda248428f8bacd1e8fcbbe16dd3aab06ab",
+        "gt": "control-data/w035/pub_2p399_ds8.jpg",
+        "gt_sha256": "98ec04265178253d9dbcfaa80446622b4d531afe4a4e773c473affffc5ed1cac",
+        "gt_note": "w035 crop/resize geometry"
+      },
+      "claim_stats": {
+        "shape": [
+          1280,
+          1280
+        ],
+        "mean": 83.35317993164062,
+        "p50": 65.0,
+        "p90": 150.0,
+        "p99": 203.0,
+        "max": 217.0,
+        "frac_gt160": 0.0792779541015625,
+        "frac_gt192": 0.0253814697265625
+      },
+      "bars": {
+        "cross_dice192_min": 0.2,
+        "frac_gt192_min": 0.005,
+        "gt_pearson_min": 0.35,
+        "gt_dice160_min": 0.3,
+        "reverse_pearson_max": 0.5,
+        "chance_multiple_min": 2.0
+      },
+      "w035_control_bar": {
+        "model": "reader-v3",
+        "pearson": 0.678235,
+        "dice160": 0.520171,
+        "dice192": 0.248,
+        "frac_gt192": 0.0254,
+        "reverse_dice160": 0.011,
+        "source": "all-scrolls/control-tests/koine-r1 (Dec 8 R1), reproduced exactly by compare_w035.py"
+      },
+      "legs": {
+        "ink_fraction": {
+          "status": "RUN",
+          "claim_frac_gt192": 0.0253814697265625,
+          "second_frac_gt192": 0.0342987060546875,
+          "geomean_frac_gt192": 0.029505110902813377,
+          "floor": 0.005
+        },
+        "cross_family": {
+          "status": "RUN",
+          "dice192": 0.5717120065453057,
+          "dice160": 0.6510456133444865,
+          "pearson": 0.7516043815467621,
+          "chance_dice192_shifted_null": 0.03698097770505216,
+          "enrichment_over_chance": 15.459623893805308,
+          "geomean_frac_gt192": 0.029505110902813377,
+          "bar_dice192": 0.2,
+          "pass": true
+        },
+        "ground_truth": {
+          "status": "RUN",
+          "pearson": 0.678235367096162,
+          "dice160": 0.5201711196389351,
+          "dice192": 0.24802599111696003,
+          "gt_frac_gt128": 0.1230316162109375,
+          "gate": {
+            "pearson_min": 0.35,
+            "dice160_min": 0.3
+          },
+          "pass": true,
+          "vs_w035_bar": {
+            "bar": {
+              "model": "reader-v3",
+              "pearson": 0.678235,
+              "dice160": 0.520171,
+              "dice192": 0.248,
+              "frac_gt192": 0.0254,
+              "reverse_dice160": 0.011,
+              "source": "all-scrolls/control-tests/koine-r1 (Dec 8 R1), reproduced exactly by compare_w035.py"
+            },
+            "pearson_delta": 3.670961619128832e-07,
+            "dice160_delta": 1.1963893509214785e-07,
+            "beats_bar": false
+          }
+        },
+        "reverse_null": {
+          "status": "RUN",
+          "fwd_rev_pearson": 0.057608189536651457,
+          "fwd_rev_dice192": 0.012370054951590265,
+          "frac_gt192_fwd": 0.0253814697265625,
+          "frac_gt192_rev": 0.00027587890625,
+          "texture_signature": false,
+          "pass": true,
+          "note": "w035 control reverse Pearson ~ -0.01..0.01; PHerc1203 texture pockets 0.63-0.77"
+        },
+        "periodicity": {
+          "status": "RUN",
+          "row_profile_max_autocorr": 0.4744722801708556,
+          "row_lag_px": 494,
+          "col_profile_max_autocorr": 0.4298983242279305,
+          "col_lag_px": 102,
+          "fft_peak_to_median": 7123.879603163347,
+          "fft_dominant_row_period_px": 426.0,
+          "reference": "w035 known-ink labels: row autocorr 0.445 @ lag ~500px (1280px frame)",
+          "note": "descriptive leg; supports, never carries, a claim"
+        },
+        "fiber_proxy": {
+          "status": "NOT_RUN",
+          "reason": "no --surface image supplied",
+          "honest_status": "proxy only; direct w035 test was negative (best Pearson 0.033 vs known ink); weight 0 in trust score"
+        },
+        "depth_profile": {
+          "status": "NOT_RUN",
+          "reason": "no --depth-stack supplied"
+        }
+      },
+      "trust_score_0_100": 98.8,
+      "trust_score_breakdown": {
+        "cross_family": {
+          "subscore_0_1": 1.0,
+          "weight": 35
+        },
+        "ground_truth": {
+          "subscore_0_1": 1.0,
+          "weight": 30
+        },
+        "reverse_null": {
+          "subscore_0_1": 0.9424,
+          "weight": 20
+        },
+        "ink_fraction": {
+          "subscore_0_1": 1.0,
+          "weight": 10
+        },
+        "periodicity": {
+          "subscore_0_1": 1.0,
+          "weight": 5
+        }
+      },
+      "verdict": "PASS",
+      "reasons": [
+        "claim frac>192 0.0254 >= floor 0.005",
+        "cross-family Dice192 0.5717 >= bar 0.2",
+        "GT gate pass (Pearson 0.678, Dice160 0.520)",
+        "reverse null clean (fwd/rev Pearson 0.058)",
+        "survives every supplied falsification leg; letterforms still require human reading"
+      ]
+    },
+    {
+      "tool": "claim-verifier",
+      "version": "1.0.0",
+      "generated_utc": "2026-12-15T03:12:52.989039+00:00",
+      "labels": {
+        "case": "negative_pherc1203_pocket",
+        "description": "PHerc1203 pocket win_30118636_qtr: Studio claim vs reader-v3; known texture-noise negative (best pocket cross Dice192 0.083, bar 0.2)",
+        "expected_verdict": "FAIL",
+        "claim": "gpu-first-run/outputs/live-v3/win_30118636_qtr_studio.tif",
+        "claim_sha256": "ea8943305853ee8449882be3608c47c27eedc546a1976cc66b3f24057cba3ed1",
+        "second": "ink-outputs/win_30118636_qtr_r3.tif",
+        "second_sha256": "c4dfad1256ac07c5dfe1a1e039a291f7173e2c9f2928bc3af33da9f867695c01",
+        "reverse": "gpu-first-run/outputs/live-v3/win_30118636_qtr_studio_reverse.tif",
+        "reverse_sha256": "ded0c087c429c1462c9317710d1ae8585c51f90c9900b30480383856184e13cb"
+      },
+      "claim_stats": {
+        "shape": [
+          2268,
+          2268
+        ],
+        "mean": 40.84821319580078,
+        "p50": 43.0,
+        "p90": 86.0,
+        "p99": 201.0,
+        "max": 237.0,
+        "frac_gt160": 0.028285571201503008,
+        "frac_gt192": 0.01357103197932122
+      },
+      "bars": {
+        "cross_dice192_min": 0.2,
+        "frac_gt192_min": 0.005,
+        "gt_pearson_min": 0.35,
+        "gt_dice160_min": 0.3,
+        "reverse_pearson_max": 0.5,
+        "chance_multiple_min": 2.0
+      },
+      "w035_control_bar": {
+        "model": "reader-v3",
+        "pearson": 0.678235,
+        "dice160": 0.520171,
+        "dice192": 0.248,
+        "frac_gt192": 0.0254,
+        "reverse_dice160": 0.011,
+        "source": "all-scrolls/control-tests/koine-r1 (Dec 8 R1), reproduced exactly by compare_w035.py"
+      },
+      "legs": {
+        "ink_fraction": {
+          "status": "RUN",
+          "claim_frac_gt192": 0.01357103197932122,
+          "second_frac_gt192": 0.0006604036218968612,
+          "geomean_frac_gt192": 0.0029937198720023663,
+          "floor": 0.005
+        },
+        "cross_family": {
+          "status": "RUN",
+          "dice192": 0.0825911152396044,
+          "dice160": 0.19075331014132266,
+          "pearson": 0.6475863541433984,
+          "chance_dice192_shifted_null": 0.0,
+          "enrichment_over_chance": null,
+          "geomean_frac_gt192": 0.0029937198720023663,
+          "bar_dice192": 0.2,
+          "pass": false
+        },
+        "ground_truth": {
+          "status": "NOT_RUN",
+          "reason": "no ground truth supplied"
+        },
+        "reverse_null": {
+          "status": "RUN",
+          "fwd_rev_pearson": 0.6436401020172527,
+          "fwd_rev_dice192": 0.07853247534196393,
+          "frac_gt192_fwd": 0.01357103197932122,
+          "frac_gt192_rev": 0.014555707971345831,
+          "texture_signature": true,
+          "pass": false,
+          "note": "w035 control reverse Pearson ~ -0.01..0.01; PHerc1203 texture pockets 0.63-0.77"
+        },
+        "periodicity": {
+          "status": "RUN",
+          "row_profile_max_autocorr": 0.3837236927972947,
+          "row_lag_px": 181,
+          "col_profile_max_autocorr": 0.7509602617256452,
+          "col_lag_px": 181,
+          "fft_peak_to_median": 3178.4287379886305,
+          "fft_dominant_row_period_px": null,
+          "reference": "w035 known-ink labels: row autocorr 0.445 @ lag ~500px (1280px frame)",
+          "note": "descriptive leg; supports, never carries, a claim"
+        },
+        "fiber_proxy": {
+          "status": "NOT_RUN",
+          "reason": "no --surface image supplied",
+          "honest_status": "proxy only; direct w035 test was negative (best Pearson 0.033 vs known ink); weight 0 in trust score"
+        },
+        "depth_profile": {
+          "status": "NOT_RUN",
+          "reason": "no --depth-stack supplied"
+        }
+      },
+      "trust_score_0_100": 28.3,
+      "trust_score_breakdown": {
+        "cross_family": {
+          "subscore_0_1": 0.2065,
+          "weight": 35
+        },
+        "reverse_null": {
+          "subscore_0_1": 0.3564,
+          "weight": 20
+        },
+        "ink_fraction": {
+          "subscore_0_1": 0.1179,
+          "weight": 10
+        },
+        "periodicity": {
+          "subscore_0_1": 0.8623,
+          "weight": 5
+        }
+      },
+      "verdict": "FAIL",
+      "reasons": [
+        "claim frac>192 0.0136 >= floor 0.005",
+        "cross-family Dice192 0.0826 < bar 0.2 (chance level 0.0000)",
+        "reverse-null texture signature: fwd/rev Pearson 0.644, rev frac>192 0.0146 vs fwd 0.0136"
+      ]
+    }
+  ]
+}

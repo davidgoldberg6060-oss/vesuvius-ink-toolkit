@@ -1,0 +1,5 @@
+# Claim Verifier — CPU only, no GPU / torch.
+numpy>=1.24
+Pillow>=9.0
+# Optional: multi-page and 16-bit TIFF support (Pillow fallback otherwise)
+tifffile>=2023.0

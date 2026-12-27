@@ -17,7 +17,7 @@
 
 ## Reasons
 
-- claim frac>192 0.0254 >= floor 0.005
+- claim calibrated frac 0.0254 >= floor 0.005
 - cross-family Dice192 0.5717 >= bar 0.2
 - GT gate pass (Pearson 0.678, Dice160 0.520)
 - reverse null clean (fwd/rev Pearson 0.058)
@@ -34,8 +34,11 @@
 | periodicity | RUN | row autocorr 0.4744722801708556 @ lag 494px |
 | fiber_proxy | NOT_RUN | no --surface image supplied |
 | depth_profile | NOT_RUN | no --depth-stack supplied |
+| ensemble | RUN |  |
+| bleed_through | NOT_RUN | no --adjacent wrap map supplied |
+| segment_qc | RUN |  |
 
-Generated 2026-12-15T03:12:48.388484+00:00 by claim-verifier 1.0.0. PASS = survives every supplied falsification leg, not 'letters proven'.
+Generated 2026-12-27T03:12:05.493941+00:00 by claim-verifier 1.1.0. PASS = survives every supplied falsification leg, not 'letters proven'.
 
 ---
 
@@ -53,7 +56,7 @@ Generated 2026-12-15T03:12:48.388484+00:00 by claim-verifier 1.0.0. PASS = survi
 
 ## Reasons
 
-- claim frac>192 0.0136 >= floor 0.005
+- claim calibrated frac 0.0136 >= floor 0.005
 - cross-family Dice192 0.0826 < bar 0.2 (chance level 0.0000)
 - reverse-null texture signature: fwd/rev Pearson 0.644, rev frac>192 0.0146 vs fwd 0.0136
 
@@ -68,7 +71,10 @@ Generated 2026-12-15T03:12:48.388484+00:00 by claim-verifier 1.0.0. PASS = survi
 | periodicity | RUN | row autocorr 0.3837236927972947 @ lag 181px |
 | fiber_proxy | NOT_RUN | no --surface image supplied |
 | depth_profile | NOT_RUN | no --depth-stack supplied |
+| ensemble | RUN |  |
+| bleed_through | NOT_RUN | no --adjacent wrap map supplied |
+| segment_qc | RUN |  |
 
-Generated 2026-12-15T03:12:52.989039+00:00 by claim-verifier 1.0.0. PASS = survives every supplied falsification leg, not 'letters proven'.
+Generated 2026-12-27T03:12:07.728275+00:00 by claim-verifier 1.1.0. PASS = survives every supplied falsification leg, not 'letters proven'.
 
 ---

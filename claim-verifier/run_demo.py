@@ -45,7 +45,7 @@ REAL_CASES = [
         "second": "all-scrolls/control-tests/koine-r1/outputs/ink9um-s43-s075000_koine.tif",
         "reverse": "all-scrolls/control-tests/koine-r1/outputs/reader-v3_koine_reverse.tif",
         "gt": "control-data/w035/pub_2p399_ds8.jpg",
-        "gt_mode": "w035",
+        "gt_mode": "w035", "claim_model": "reader-v3", "second_model": "ink9um-s43",
         "description": "w035 known ink: reader-v3 (Reader family) vs "
                        "ink9um-s43 (ink9um family), Dec 8 R1 outputs",
     },
@@ -55,7 +55,7 @@ REAL_CASES = [
         "claim": "gpu-first-run/outputs/live-v3/win_30118636_qtr_studio.tif",
         "second": "ink-outputs/win_30118636_qtr_r3.tif",
         "reverse": "gpu-first-run/outputs/live-v3/win_30118636_qtr_studio_reverse.tif",
-        "gt": None,
+        "gt": None, "claim_model": "studio", "second_model": "reader-v3",
         "description": "PHerc1203 pocket win_30118636_qtr: Studio claim vs "
                        "reader-v3; known texture-noise negative "
                        "(best pocket cross Dice192 0.083, bar 0.2)",
@@ -85,11 +85,13 @@ def synthetic_cases():
     return [
         {"name": "positive_SYNTHETIC", "expected": "PASS",
          "arrays": {"claim": pos_claim, "second": pos_second,
+                    "claim_model": "synthetic-a", "second_model": "synthetic-b",
                     "reverse": pos_rev, "gt": ink},
          "description": "SYNTHETIC positive (shared line-band ink); "
                         "not scroll evidence"},
         {"name": "negative_SYNTHETIC", "expected": "FAIL",
          "arrays": {"claim": neg_claim, "second": neg_second,
+                    "claim_model": "synthetic-a", "second_model": "synthetic-b",
                     "reverse": neg_rev},
          "description": "SYNTHETIC negative (shared texture, reverse "
                         "mirrors forward); not scroll evidence"},
@@ -104,7 +106,9 @@ def run_real(case):
         return None, missing
     claim = load_map(paths["claim"])
     kwargs = {"second": load_map(paths["second"]),
-              "reverse": load_map(paths["reverse"])}
+              "reverse": load_map(paths["reverse"]),
+              "claim_model": case.get("claim_model"),
+              "second_model": case.get("second_model")}
     labels = {"case": case["name"], "description": case["description"],
               "expected_verdict": case["expected"]}
     for k, p in paths.items():

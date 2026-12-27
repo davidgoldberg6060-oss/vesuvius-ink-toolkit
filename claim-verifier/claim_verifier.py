@@ -145,6 +145,45 @@ WEIGHTS = {  # trust-score weights; renormalised over legs that ran
 }
 W035_GT_BOX = (965, 1107, 1590, 1731)  # JPG crop for the 1280x1280 control
 
+# Model-family registry (2026-12-25): cross-family agreement is the
+# acceptance bar, so family identity must be declared and checked, not
+# trusted. Argus V3 is a reader-v3 fine-tune average -- Argus + reader-v3
+# is SAME family and must never count as cross-family agreement. ink9um
+# seeds share one architecture. Unknown names form their own family only
+# when declared; undeclared models cannot produce a PASS.
+# Calibrated thresholds are (160-equivalent, 192-equivalent): Argus was
+# recalibrated 2026-12-15 to >205/>234 where reader-v3 uses >160/>192.
+MODEL_FAMILY_PREFIXES = (
+    ("argus", "reader"),
+    ("reader", "reader"),
+    ("ink9um", "ink9um"),
+    ("ink_9um", "ink9um"),
+    ("ink-9um", "ink9um"),
+)
+MODEL_THRESHOLDS = {"argus": (205, 234)}  # prefix -> (thr160eq, thr192eq)
+DEFAULT_THRESHOLDS = (160, 192)
+
+
+def model_family(name):
+    """Family of a declared model name, or None if undeclared/empty."""
+    if not name:
+        return None
+    n = str(name).strip().lower()
+    for prefix, family in MODEL_FAMILY_PREFIXES:
+        if n.startswith(prefix):
+            return family
+    return n
+
+
+def model_thresholds(name):
+    """(160-equivalent, 192-equivalent) thresholds for a model name."""
+    if name:
+        n = str(name).strip().lower()
+        for prefix, thr in MODEL_THRESHOLDS.items():
+            if n.startswith(prefix):
+                return thr
+    return DEFAULT_THRESHOLDS
+
 
 # ------------------------------------------------------------------ io ---
 def sha256_file(path):
@@ -260,25 +299,44 @@ def downsample(arr, max_side=512):
 
 
 # ----------------------------------------------------------------- legs ---
-def leg_cross_family(claim, second):
-    a192, b192 = claim > 192, second > 192
+def leg_cross_family(claim, second, claim_model=None, second_model=None):
+    thr_a = model_thresholds(claim_model)
+    thr_b = model_thresholds(second_model)
+    a192, b192 = claim > thr_a[1], second > thr_b[1]
     d192 = dice(a192, b192)
     # Shifted-map chance null: roll the second mask by 1/4 frame both axes.
     shifted = np.roll(b192, (claim.shape[0] // 4, claim.shape[1] // 4),
                       axis=(0, 1))
     chance = dice(a192, shifted)
     fa, fb = float(np.mean(a192)), float(np.mean(b192))
-    return {
-        "status": "RUN",
+    fam_a, fam_b = model_family(claim_model), model_family(second_model)
+    declared = fam_a is not None and fam_b is not None
+    same_family = declared and fam_a == fam_b
+    leg = {
+        "status": "SAME_FAMILY_NOT_COUNTED" if same_family else "RUN",
+        "claim_model": claim_model, "second_model": second_model,
+        "claim_family": fam_a, "second_family": fam_b,
+        "family_verified": bool(declared and not same_family),
+        "claim_thresholds_160eq_192eq": list(thr_a),
+        "second_thresholds_160eq_192eq": list(thr_b),
         "dice192": d192,
-        "dice160": dice(claim > 160, second > 160),
+        "dice160": dice(claim > thr_a[0], second > thr_b[0]),
         "pearson": pearson(claim, second),
         "chance_dice192_shifted_null": chance,
         "enrichment_over_chance": (d192 / chance) if chance > 0 else None,
         "geomean_frac_gt192": math.sqrt(fa * fb),
         "bar_dice192": BAR["cross_dice192_min"],
-        "pass": bool(d192 >= BAR["cross_dice192_min"]),
+        "pass": bool(not same_family and declared
+                     and d192 >= BAR["cross_dice192_min"]),
     }
+    if same_family:
+        leg["reason"] = (f"same model family ({fam_a}): {claim_model} + "
+                         f"{second_model} agreement never counts as "
+                         "cross-family (Argus is a reader-v3 fine-tune)")
+    elif not declared:
+        leg["reason"] = ("model families undeclared: declare claim_model "
+                         "and second_model; undeclared agreement cannot PASS")
+    return leg
 
 
 def leg_ground_truth(claim, gt):
@@ -550,7 +608,7 @@ def trust_score(legs):
     """Weighted 0-100 over legs that ran; returns (score, breakdown)."""
     parts = {}
     cf = legs.get("cross_family", {})
-    if cf.get("status") == "RUN":
+    if cf.get("status") == "RUN" and cf.get("family_verified"):
         parts["cross_family"] = _clamp01(cf["dice192"] / 0.4)
     gt = legs.get("ground_truth", {})
     if gt.get("status") == "RUN":
@@ -583,11 +641,12 @@ def verdict(legs):
     gt = legs.get("ground_truth", {})
     rv = legs.get("reverse_null", {})
     ink = legs["ink_fraction"]
-    if ink["claim_frac_gt192"] < BAR["frac_gt192_min"]:
-        fails.append(f"claim frac>192 {ink['claim_frac_gt192']:.5f} below "
+    claim_frac = ink.get("claim_frac_calibrated", ink["claim_frac_gt192"])
+    if claim_frac < BAR["frac_gt192_min"]:
+        fails.append(f"claim calibrated frac {claim_frac:.5f} below "
                      f"floor {BAR['frac_gt192_min']}")
     else:
-        reasons.append(f"claim frac>192 {ink['claim_frac_gt192']:.4f} "
+        reasons.append(f"claim calibrated frac {claim_frac:.4f} "
                        f">= floor {BAR['frac_gt192_min']}")
     if cf.get("status") == "RUN":
         if cf["dice192"] < BAR["cross_dice192_min"]:
@@ -623,6 +682,12 @@ def verdict(legs):
                            f"{rv['fwd_rev_pearson']:.3f})")
     if fails:
         return "FAIL", reasons + fails
+    if cf.get("status") == "SAME_FAMILY_NOT_COUNTED":
+        return "INCONCLUSIVE", reasons + [cf["reason"] +
+            "; supply a genuinely different-family second map"]
+    if cf.get("status") == "RUN" and not cf.get("family_verified"):
+        return "INCONCLUSIVE", reasons + [cf.get("reason",
+            "model families undeclared; agreement cannot PASS")]
     if cf.get("status") != "RUN" and gt.get("status") != "RUN":
         return "INCONCLUSIVE", reasons + [
             "single-model claim: no second-family map and no ground "
@@ -638,8 +703,15 @@ def verdict(legs):
 
 # ----------------------------------------------------------------- api ---
 def verify_claim(claim, second=None, reverse=None, gt=None, surface=None,
-                 depth_stack=None, adjacent=None, labels=None):
-    """Score one claim from arrays (float, 0..255). Returns report dict."""
+                 depth_stack=None, adjacent=None, labels=None,
+                 claim_model=None, second_model=None):
+    """Score one claim from arrays (float, 0..255). Returns report dict.
+
+    Declare claim_model/second_model (e.g. "reader-v3", "ink9um-s42",
+    "argus-v3"): same-family pairs (Argus+reader) never count as
+    cross-family agreement, undeclared pairs cannot PASS, and Argus
+    maps are thresholded at their calibrated >205/>234.
+    """
     claim = normalise(claim)
     if claim.ndim != 2:
         raise ValueError(f"claim must be 2-D, got shape {claim.shape}")
@@ -650,16 +722,21 @@ def verify_claim(claim, second=None, reverse=None, gt=None, surface=None,
             raise ValueError(f"{name} shape {normalise(arr).shape} != "
                              f"claim shape {claim.shape}")
     legs = {}
+    thr_claim = model_thresholds(claim_model)
     legs["ink_fraction"] = {
         "status": "RUN",
+        "claim_model": claim_model,
+        "claim_threshold_192eq": thr_claim[1],
         "claim_frac_gt192": float(np.mean(claim > 192)),
+        "claim_frac_calibrated": float(np.mean(claim > thr_claim[1])),
         "second_frac_gt192": (float(np.mean(normalise(second) > 192))
                               if second is not None else None),
         "geomean_frac_gt192": None,
         "floor": BAR["frac_gt192_min"],
     }
     if second is not None:
-        legs["cross_family"] = leg_cross_family(claim, normalise(second))
+        legs["cross_family"] = leg_cross_family(
+            claim, normalise(second), claim_model, second_model)
         legs["ink_fraction"]["geomean_frac_gt192"] = \
             legs["cross_family"]["geomean_frac_gt192"]
     else:
@@ -688,7 +765,7 @@ def verify_claim(claim, second=None, reverse=None, gt=None, surface=None,
     v, reasons = verdict(legs)
     return {
         "tool": "claim-verifier",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "generated_utc": datetime.now(timezone.utc).isoformat(),
         "labels": labels or {},
         "claim_stats": map_stats(claim),
@@ -762,6 +839,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("claim", help="claim prediction TIFF/PNG/NPY")
     ap.add_argument("--second", help="second-family prediction, same surface")
+    ap.add_argument("--claim-model", help="claim model name, e.g. reader-v3 "
+                    "(required for PASS; Argus+reader is same family)")
+    ap.add_argument("--second-model", help="second model name, e.g. ink9um-s42")
     ap.add_argument("--reverse", help="reversed-volume prediction (null)")
     ap.add_argument("--gt", help="ground-truth ink map")
     ap.add_argument("--gt-mode", choices=("w035", "mask"), default="mask",
@@ -779,7 +859,8 @@ def main(argv=None):
     if claim.ndim != 2:
         sys.exit(f"claim must be a single 2-D map, got shape {claim.shape}")
     labels = {"claim": args.claim, "claim_sha256": sha256_file(args.claim)}
-    kwargs = {}
+    kwargs = {"claim_model": args.claim_model,
+              "second_model": args.second_model}
     if args.second:
         kwargs["second"] = load_map(args.second)
         labels["second_family"] = args.second

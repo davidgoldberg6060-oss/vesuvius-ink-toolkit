@@ -39,7 +39,8 @@ class TestVerdicts(unittest.TestCase):
         claim = np.clip(ink * 0.9 + rng.normal(15, 10, ink.shape), 0, 255)
         second = np.clip(ink * 0.85 + rng.normal(15, 10, ink.shape), 0, 255)
         reverse = np.clip(rng.normal(15, 10, ink.shape), 0, 255)
-        r = cv.verify_claim(claim, second=second, reverse=reverse, gt=ink)
+        r = cv.verify_claim(claim, second=second, reverse=reverse, gt=ink,
+                            claim_model="reader-v3", second_model="ink9um-s42")
         self.assertEqual(r["verdict"], "PASS", r["reasons"])
         self.assertGreaterEqual(r["legs"]["cross_family"]["dice192"], 0.2)
         self.assertIsNotNone(r["trust_score_0_100"])
@@ -78,6 +79,35 @@ class TestVerdicts(unittest.TestCase):
         self.assertEqual(r["legs"]["depth_profile"]["status"], "RUN")
         self.assertEqual(r["legs"]["depth_profile"]["peak_layer"], 1)
         self.assertEqual(r["legs"]["fiber_proxy"]["status"], "RUN")
+
+
+class TestFamilyGuard(unittest.TestCase):
+    def test_argus_reader_same_family_never_passes(self):
+        ink, rng = ink_map()
+        claim = np.clip(ink + rng.normal(15, 10, ink.shape), 0, 255)
+        r = cv.verify_claim(claim, second=claim.copy(), gt=ink,
+                            claim_model="argus-v3", second_model="reader-v3")
+        self.assertEqual(r["legs"]["cross_family"]["status"],
+                         "SAME_FAMILY_NOT_COUNTED")
+        self.assertNotEqual(r["verdict"], "PASS")
+        self.assertNotIn("cross_family", r["trust_score_breakdown"])
+
+    def test_undeclared_models_cannot_pass(self):
+        ink, rng = ink_map()
+        claim = np.clip(ink + rng.normal(15, 10, ink.shape), 0, 255)
+        r = cv.verify_claim(claim, second=claim.copy(), gt=ink)
+        self.assertEqual(r["verdict"], "INCONCLUSIVE", r["reasons"])
+        self.assertFalse(r["legs"]["cross_family"]["family_verified"])
+
+    def test_ink9um_seeds_same_family_and_argus_thresholds(self):
+        self.assertEqual(cv.model_family("ink9um-s42"),
+                         cv.model_family("ink9um-s43"))
+        self.assertEqual(cv.model_thresholds("argus-v3"), (205, 234))
+        self.assertEqual(cv.model_thresholds("reader-v3"), (160, 192))
+        # Argus map at 210: above reader 192, below Argus 234 -> no ink.
+        m = np.full((64, 64), 210.0, dtype=np.float32)
+        leg = cv.leg_cross_family(m, m.copy(), "argus-v3", "ink9um-s42")
+        self.assertEqual(leg["dice192"], 0.0)
 
 
 class TestCliAndDemo(unittest.TestCase):
